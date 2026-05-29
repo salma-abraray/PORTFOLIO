@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salma Abraray — Graphic Designer</title>
+  <meta name="description" content="Portfolio of Salma Abraray — Graphic Designer, Media & Information Designer, Visual Storyteller based in Milan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Playfair+Display:ital,wght@0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">Salma Abraray</a>
+
+  <ul class="nav-links">
+    <li><a href="#work"><span data-lang="en" class="lang-active">Work</span><span data-lang="fr">Projets</span><span data-lang="nl">Werk</span></a></li>
+    <li><a href="#about"><span data-lang="en" class="lang-active">About</span><span data-lang="fr">À propos</span><span data-lang="nl">Over mij</span></a></li>
+    <li><a href="#cv">CV</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-set-lang="en" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" data-set-lang="fr" onclick="setLang('fr')">FR</button>
+      <button class="lang-btn" data-set-lang="nl" onclick="setLang('nl')">NL</button>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileMenuClose">✕</button>
+  <a href="#work"><span data-lang="en" class="lang-active">Work</span><span data-lang="fr">Projets</span><span data-lang="nl">Werk</span></a>
+  <a href="#about"><span data-lang="en" class="lang-active">About</span><span data-lang="fr">À propos</span><span data-lang="nl">Over mij</span></a>
+  <a href="#cv">CV</a>
+  <a href="#contact">Contact</a>
+  <div class="mobile-menu-lang">
+    <button class="mobile-lang-btn active" data-set-lang="en" onclick="setLang('en')">EN</button>
+    <button class="mobile-lang-btn" data-set-lang="fr" onclick="setLang('fr')">FR</button>
+    <button class="mobile-lang-btn" data-set-lang="nl" onclick="setLang('nl')">NL</button>
+  </div>
+</div>
+
+
+<!-- ===================== HERO ===================== -->
+<section id="home">
+  <div class="hero-inner">
+
+    <!-- Left: Text -->
+    <div class="hero-left">
+      <p class="hero-eyebrow">
+        <span data-lang="en" class="lang-active">Portfolio 2025</span>
+        <span data-lang="fr">Portfolio 2025</span>
+        <span data-lang="nl">Portfolio 2025</span>
+      </p>
+
+      <div class="hero-name-block">
+        <div class="hero-firstname">Salma</div>
+        <div class="hero-lastname">Abraray</div>
+      </div>
+
+      <div class="hero-bottom">
+        <p class="hero-desc">
+          <span data-lang="en" class="lang-active">Graphic Designer · Media &amp; Information Designer<br><em>Where creativity meets clarity.</em></span>
+          <span data-lang="fr">Graphiste · Designer Médias &amp; Information<br><em>Là où la créativité rencontre la clarté.</em></span>
+          <span data-lang="nl">Grafisch Ontwerper · Media &amp; Informatieontwerp<br><em>Waar creativiteit en helderheid samenkomen.</em></span>
+        </p>
+        <div class="hero-cta-group">
+          <a href="#work" class="hero-link">
+            <span data-lang="en" class="lang-active">View Work</span>
+            <span data-lang="fr">Voir Projets</span>
+            <span data-lang="nl">Bekijk Werk</span>
+          </a>
+          <a href="#contact" class="hero-link">
+            <span data-lang="en" class="lang-active">Get in touch</span>
+            <span data-lang="fr">Me contacter</span>
+            <span data-lang="nl">Contact</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Photo -->
+    <div class="hero-right">
+      <div class="hero-img-wrap">
+        <img src="images/profile.jpg" alt="Salma Abraray" />
+      </div>
+      <span class="hero-img-caption">Milan · 2025</span>
+    </div>
+
+  </div>
+
+  <!-- Marquee ticker -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <!-- Duplicated for seamless loop -->
+      <span data-lang="en" class="lang-active">Available for collaborations</span>
+      <span data-lang="fr">Disponible pour collaborations</span>
+      <span data-lang="nl">Beschikbaar voor samenwerking</span>
+      <span class="dot">·</span>
+      <span>Graphic Design</span>
+      <span class="dot">·</span>
+      <span>Branding</span>
+      <span class="dot">·</span>
+      <span>Editorial</span>
+      <span class="dot">·</span>
+      <span>Data Visualisation</span>
+      <span class="dot">·</span>
+      <span>Motion Design</span>
+      <span class="dot">·</span>
+      <span>UI / UX</span>
+      <span class="dot">·</span>
+      <span data-lang="en" class="lang-active">Available for collaborations</span>
+      <span data-lang="fr">Disponible pour collaborations</span>
+      <span data-lang="nl">Beschikbaar voor samenwerking</span>
+      <span class="dot">·</span>
+      <span>Graphic Design</span>
+      <span class="dot">·</span>
+      <span>Branding</span>
+      <span class="dot">·</span>
+      <span>Editorial</span>
+      <span class="dot">·</span>
+      <span>Data Visualisation</span>
+      <span class="dot">·</span>
+      <span>Motion Design</span>
+      <span class="dot">·</span>
+      <span>UI / UX</span>
+      <span class="dot">·</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== WORK ===================== -->
+<section id="work">
+  <div class="work-header fade-in">
+    <div>
+      <p class="section-label">
+        <span data-lang="en" class="lang-active">Selected Projects</span>
+        <span data-lang="fr">Projets Sélectionnés</span>
+        <span data-lang="nl">Geselecteerde Projecten</span>
+      </p>
+      <h2 class="section-title">
+        <span data-lang="en" class="lang-active">My Work</span>
+        <span data-lang="fr">Mes Projets</span>
+        <span data-lang="nl">Mijn Werk</span>
+      </h2>
+    </div>
+    <span class="work-count">09</span>
+  </div>
+
+  <div class="project-list">
+
+    <div class="project-row fade-in" onclick="openProject('animal-farm')" data-img="images/animal-farm.jpg">
+      <span class="pr-year">2025</span>
+      <span class="pr-title">Animal Farm</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Book Design</span>
+        <span class="pr-tag">Collaborative</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in fade-in-delay-1" onclick="openProject('riad-feinek')" data-img="images/riad-feinek.jpg">
+      <span class="pr-year">2024</span>
+      <span class="pr-title">Riad Feinek</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Branding</span>
+        <span class="pr-tag">Social Media</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in fade-in-delay-2" onclick="openProject('origin-jewellery')" data-img="images/origin-jewellery.jpg">
+      <span class="pr-year">2020</span>
+      <span class="pr-title">Origin Jewellery</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Branding</span>
+        <span class="pr-tag">Photography</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in" onclick="openProject('mapping-privilege')" data-img="images/mapping-privilege.jpg">
+      <span class="pr-year">2024</span>
+      <span class="pr-title">Mapping Privilege</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Data Design</span>
+        <span class="pr-tag">Web Design</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in fade-in-delay-1" onclick="openProject('periodic-table')" data-img="images/periodic-table.jpg">
+      <span class="pr-year">2024</span>
+      <span class="pr-title">The Periodic Table</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Information Design</span>
+        <span class="pr-tag">Product</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in fade-in-delay-2" onclick="openProject('connect')" data-img="images/connect.jpg">
+      <span class="pr-year">2024</span>
+      <span class="pr-title">Connect — The Striped Canvas</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Data Design</span>
+        <span class="pr-tag">Product</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in" onclick="openProject('twice-burned')" data-img="images/twice-burned.jpg">
+      <span class="pr-year">2024</span>
+      <span class="pr-title">The Twice-Burned Library</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Book Design</span>
+        <span class="pr-tag">Bookbinding</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in fade-in-delay-1" onclick="openProject('visual-lexicon')" data-img="images/visual-lexicon.jpg">
+      <span class="pr-year">2024</span>
+      <span class="pr-title">Visual Lexicon</span>
+      <div class="pr-tags">
+        <span class="pr-tag">Animation</span>
+        <span class="pr-tag">Illustration</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+    <div class="project-row fade-in fade-in-delay-2" onclick="openProject('revealing-library')" data-img="images/revealing-library.jpg">
+      <span class="pr-year">2024</span>
+      <span class="pr-title">Revealing the Library</span>
+      <div class="pr-tags">
+        <span class="pr-tag">UI/UX</span>
+        <span class="pr-tag">Web Design</span>
+      </div>
+      <span class="pr-arrow">→</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Hover preview image (follows mouse) -->
+<div class="project-hover-img" id="hoverImg">
+  <img id="hoverImgEl" src="" alt="" />
+</div>
+
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about">
+  <p class="section-label fade-in">
+    <span data-lang="en" class="lang-active">Who I Am</span>
+    <span data-lang="fr">Qui Je Suis</span>
+    <span data-lang="nl">Wie Ik Ben</span>
+  </p>
+
+  <p class="about-statement fade-in fade-in-delay-1">
+    <span data-lang="en" class="lang-active">Salma Abraray is a Graphic Designer specialising in Media &amp; Information Design — <em>where storytelling, emotion, and visual communication meet.</em></span>
+    <span data-lang="fr">Salma Abraray est une Graphiste spécialisée en Design Médias &amp; Information — <em>là où la narration, l'émotion et la communication visuelle se rencontrent.</em></span>
+    <span data-lang="nl">Salma Abraray is een Grafisch Ontwerper gespecialiseerd in Media &amp; Informatieontwerp — <em>waar storytelling, emotie en visuele communicatie samenkomen.</em></span>
+  </p>
+
+  <div class="about-grid">
+
+    <!-- Left: Image -->
+    <div class="about-left fade-in">
+      <div class="about-img-collage">
+        <div class="about-img-main">
+          <img src="images/profile.jpg" alt="Salma Abraray" />
+        </div>
+        <span class="about-img-label">Brussels → Milan · 2025</span>
+      </div>
+    </div>
+
+    <!-- Right: Content -->
+    <div class="about-right">
+
+      <p class="about-body-text fade-in fade-in-delay-1">
+        <span data-lang="en" class="lang-active">
+          I'm a graduate of <em>LUCA School of Arts</em> in Brussels, currently pursuing my Master in Communication Design at <em>Politecnico di Milano</em>. Through a research and human-centred design approach, I aim to create experiences that resonate.<br><br>
+          Growing up in an Amazigh family, I was surrounded by a rich visual language where symbols carried deep cultural meanings. This shaped my passion for design and continues to influence my creative work — <em>to design is to grow.</em><br><br>
+          Outside of my studies, I love wandering through vintage markets, hunting for inspiration and unique fashion finds that often influence the textures, colors, and moods in my creative projects.
+        </span>
+        <span data-lang="fr">
+          Diplômée de <em>LUCA School of Arts</em> à Bruxelles, je poursuis actuellement mon Master en Communication Design à <em>Politecnico di Milano</em>. Mon approche centrée sur la recherche et l'humain vise à créer des expériences qui résonnent.<br><br>
+          Ayant grandi dans une famille amazighe, j'ai été entourée d'un riche langage visuel où les symboles portaient de profondes significations culturelles. Cette passion continue d'influencer mon travail créatif — <em>créer, c'est grandir.</em>
+        </span>
+        <span data-lang="nl">
+          Afgestudeerd aan <em>LUCA School of Arts</em> in Brussel, volg ik nu mijn Master Communicatieontwerp aan <em>Politecnico di Milano</em>. Via een mensgerichte ontwerpaanpak streef ik naar ervaringen die resoneren.<br><br>
+          Opgegroeid in een Amazigh-familie was ik omringd door een rijke visuele taal vol culturele symbolen. Deze passie blijft mijn creatief werk beïnvloeden — <em>ontwerpen is groeien.</em>
+        </span>
+      </p>
+
+      <!-- Info -->
+      <div class="about-info-grid fade-in fade-in-delay-2">
+        <div>
+          <p class="info-item-label"><span data-lang="en" class="lang-active">Based in</span><span data-lang="fr">Basée à</span><span data-lang="nl">Gebaseerd in</span></p>
+          <p class="info-item-value">Milan, Italy</p>
+        </div>
+        <div>
+          <p class="info-item-label"><span data-lang="en" class="lang-active">Nationality</span><span data-lang="fr">Nationalité</span><span data-lang="nl">Nationaliteit</span></p>
+          <p class="info-item-value">Belgian</p>
+        </div>
+        <div>
+          <p class="info-item-label">Email</p>
+          <p class="info-item-value"><a href="mailto:s.abraray@hotmail.com">s.abraray@hotmail.com</a></p>
+        </div>
+        <div>
+          <p class="info-item-label"><span data-lang="en" class="lang-active">Education</span><span data-lang="fr">Formation</span><span data-lang="nl">Opleiding</span></p>
+          <p class="info-item-value">MSc, Politecnico di Milano</p>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="skills-block fade-in fade-in-delay-3">
+        <p class="skills-heading"><span data-lang="en" class="lang-active">Skills &amp; Tools</span><span data-lang="fr">Compétences</span><span data-lang="nl">Vaardigheden</span></p>
+        <div class="skills-list">
+          <span class="skill-item">Graphic Design</span>
+          <span class="skill-item">Editorial Design</span>
+          <span class="skill-item">Branding</span>
+          <span class="skill-item">UI/UX Design</span>
+          <span class="skill-item">Data Visualisation</span>
+          <span class="skill-item">Motion Design</span>
+          <span class="skill-item">InDesign</span>
+          <span class="skill-item">Illustrator</span>
+          <span class="skill-item">Photoshop</span>
+          <span class="skill-item">After Effects</span>
+          <span class="skill-item">Figma</span>
+          <span class="skill-item">Photography</span>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="lang-block fade-in fade-in-delay-4">
+        <p class="skills-heading" style="margin-top:32px"><span data-lang="en" class="lang-active">Languages</span><span data-lang="fr">Langues</span><span data-lang="nl">Talen</span></p>
+        <div class="lang-row">
+          <span class="lang-name">Dutch</span>
+          <div class="lang-bar-wrap"><div class="lang-bar-fill" data-width="100"></div></div>
+          <span class="lang-level"><span data-lang="en" class="lang-active">Mother tongue</span><span data-lang="fr">Langue maternelle</span><span data-lang="nl">Moedertaal</span></span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name">French</span>
+          <div class="lang-bar-wrap"><div class="lang-bar-fill" data-width="88"></div></div>
+          <span class="lang-level"><span data-lang="en" class="lang-active">Very good</span><span data-lang="fr">Très bon</span><span data-lang="nl">Zeer goed</span></span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name">English</span>
+          <div class="lang-bar-wrap"><div class="lang-bar-fill" data-width="88"></div></div>
+          <span class="lang-level"><span data-lang="en" class="lang-active">Very good</span><span data-lang="fr">Très bon</span><span data-lang="nl">Zeer goed</span></span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name">Amazigh</span>
+          <div class="lang-bar-wrap"><div class="lang-bar-fill" data-width="65"></div></div>
+          <span class="lang-level"><span data-lang="en" class="lang-active">Good</span><span data-lang="fr">Bon</span><span data-lang="nl">Goed</span></span>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name">Italian</span>
+          <div class="lang-bar-wrap"><div class="lang-bar-fill" data-width="30"></div></div>
+          <span class="lang-level"><span data-lang="en" class="lang-active">Basic</span><span data-lang="fr">Basique</span><span data-lang="nl">Basis</span></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CV ===================== -->
+<section id="cv">
+  <p class="section-label fade-in">
+    <span data-lang="en" class="lang-active">Background</span>
+    <span data-lang="fr">Parcours</span>
+    <span data-lang="nl">Achtergrond</span>
+  </p>
+  <h2 class="section-title fade-in fade-in-delay-1" style="margin-bottom:64px">
+    <span data-lang="en" class="lang-active">Experience &amp; Education</span>
+    <span data-lang="fr">Expérience &amp; Formation</span>
+    <span data-lang="nl">Ervaring &amp; Opleiding</span>
+  </h2>
+
+  <div class="cv-grid">
+
+    <!-- Work Experience -->
+    <div class="fade-in">
+      <p class="cv-col-label"><span data-lang="en" class="lang-active">Work Experience</span><span data-lang="fr">Expériences</span><span data-lang="nl">Werkervaring</span></p>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <span class="tl-date">2024–2025</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Freelance Graphic Designer</span><span data-lang="fr">Graphiste Freelance</span><span data-lang="nl">Freelance Grafisch Ontwerper</span></p>
+            <p class="tl-org">Riad Feinek, Marrakech</p>
+            <ul class="tl-bullets">
+              <li><span data-lang="en" class="lang-active">Content creation & branding</span><span data-lang="fr">Création de contenu & branding</span><span data-lang="nl">Contentcreatie & branding</span></li>
+              <li><span data-lang="en" class="lang-active">Instagram design & visual feed</span><span data-lang="fr">Design Instagram & feed visuel</span><span data-lang="nl">Instagram & visuele feed</span></li>
+              <li><span data-lang="en" class="lang-active">Investor presentation design</span><span data-lang="fr">Présentations pour investisseurs</span><span data-lang="nl">Investeerderspresentaties</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-date">2025</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Graphic Designer & Admin Assistant</span><span data-lang="fr">Graphiste & Assistante Administrative</span><span data-lang="nl">Grafisch Ontwerper & Admin</span></p>
+            <p class="tl-org">Red Cross, Mechelen</p>
+            <ul class="tl-bullets">
+              <li><span data-lang="en" class="lang-active">Poster, card and event design</span><span data-lang="fr">Design d'affiches et événements</span><span data-lang="nl">Poster- en evenementenontwerp</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-date">2023–2025</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Sales Assistant</span><span data-lang="fr">Assistante de Vente</span><span data-lang="nl">Verkoopsassistent</span></p>
+            <p class="tl-org">Vero Moda Bestsellers, Mechelen</p>
+            <ul class="tl-bullets">
+              <li><span data-lang="en" class="lang-active">Customer styling & multilingual service</span><span data-lang="fr">Stylisme & service multilingue</span><span data-lang="nl">Klantstyling & meertalige service</span></li>
+              <li><span data-lang="en" class="lang-active">Instagram content creation</span><span data-lang="fr">Création de contenu Instagram</span><span data-lang="nl">Instagram-contentcreatie</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-date">2020–2021</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Founder & Creative Director</span><span data-lang="fr">Fondatrice & Directrice Créative</span><span data-lang="nl">Oprichter & Creatief Directeur</span></p>
+            <p class="tl-org">Origin Jewellery (Own Business)</p>
+            <ul class="tl-bullets">
+              <li><span data-lang="en" class="lang-active">Full brand: design, photography, marketing</span><span data-lang="fr">Marque complète: design, photo, marketing</span><span data-lang="nl">Volledig merk: ontwerp, foto, marketing</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="fade-in fade-in-delay-2">
+      <p class="cv-col-label"><span data-lang="en" class="lang-active">Education</span><span data-lang="fr">Formation</span><span data-lang="nl">Opleiding</span></p>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <span class="tl-date">2025–</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Master — Communication Design</span><span data-lang="fr">Master — Communication Design</span><span data-lang="nl">Master — Communicatieontwerp</span></p>
+            <p class="tl-org">Politecnico di Milano, Italy</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-date">2024–2025</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Erasmus Exchange</span><span data-lang="fr">Échange Erasmus</span><span data-lang="nl">Erasmus Uitwisseling</span></p>
+            <p class="tl-org">Politecnico di Milano, Italy</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-date">2021–2025</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Bachelor — Graphic Design, Media &amp; Information Design</span><span data-lang="fr">Bachelier — Graphic Design, Media &amp; Information Design</span><span data-lang="nl">Bachelor — Grafisch Ontwerp</span></p>
+            <p class="tl-org">LUCA School of Arts, Brussels</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-date">2023</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">C-Accelerate Exchange</span><span data-lang="fr">Échange C-Accelerate</span><span data-lang="nl">C-Accelerate Uitwisseling</span></p>
+            <p class="tl-org">Aalto University, Helsinki</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-date">2020</span>
+          <div class="tl-body">
+            <p class="tl-role"><span data-lang="en" class="lang-active">Secondary Diploma — Human Sciences</span><span data-lang="fr">Diplôme Secondaire — Sciences Humaines</span><span data-lang="nl">Secundair Diploma</span></p>
+            <p class="tl-org">Bimsem, Mechelen</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CV Download -->
+    <div class="cv-download fade-in">
+      <div class="cv-dl-text">
+        <strong><span data-lang="en" class="lang-active">Full CV available to download</span><span data-lang="fr">CV complet disponible au téléchargement</span><span data-lang="nl">Volledig CV beschikbaar om te downloaden</span></strong>
+        <span data-lang="en" class="lang-active">A complete overview of my education, experience, and skills.</span>
+        <span data-lang="fr">Un aperçu complet de ma formation, expérience et compétences.</span>
+        <span data-lang="nl">Een volledig overzicht van mijn opleiding, ervaring en vaardigheden.</span>
+      </div>
+      <a href="CV september 2025.pdf" download class="btn-dl">
+        <span data-lang="en" class="lang-active">Download CV</span>
+        <span data-lang="fr">Télécharger</span>
+        <span data-lang="nl">Download CV</span>
+        <span class="arrow">↓</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <div class="contact-wrap">
+    <p class="contact-eyebrow fade-in">
+      <span data-lang="en" class="lang-active">Get in touch</span>
+      <span data-lang="fr">Entrer en contact</span>
+      <span data-lang="nl">Neem contact op</span>
+    </p>
+    <h2 class="contact-title fade-in fade-in-delay-1">
+      <span data-lang="en" class="lang-active">Let's work<br>together</span>
+      <span data-lang="fr">Travaillons<br>ensemble</span>
+      <span data-lang="nl">Laten we<br>samenwerken</span>
+    </h2>
+    <div class="contact-divider fade-in fade-in-delay-2"></div>
+    <div class="contact-bottom fade-in fade-in-delay-3">
+      <div class="contact-email-wrap">
+        <p class="contact-email-label">Email</p>
+        <a href="mailto:s.abraray@hotmail.com" class="contact-email">s.abraray@hotmail.com</a>
+      </div>
+      <div class="contact-links-col">
+        <a href="https://www.linkedin.com/in/salma-abraray" target="_blank" class="contact-link">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73c-.97 0-1.75-.79-1.75-1.76S5.53 3.2 6.5 3.2s1.75.79 1.75 1.77-.78 1.76-1.75 1.76zM20 19h-3v-5.6c0-1.34-.48-2.25-1.65-2.25-.9 0-1.44.61-1.68 1.2-.09.21-.11.5-.11.79V19h-3s.04-9 0-11h3v1.56c.4-.61 1.11-1.48 2.7-1.48 1.97 0 3.44 1.29 3.44 4.06V19z"/></svg>
+          LinkedIn
+        </a>
+        <a href="tel:+393756211772" class="contact-link">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.5 11.5 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.5 11.5 0 00.57 3.6 1 1 0 01-.24 1.01l-2.21 2.18z"/></svg>
+          +39 375 621 1772
+        </a>
+        <a href="CV september 2025.pdf" download class="contact-link">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 7V3.5L18.5 9H13zm-2 8l-3-3h2v-4h2v4h2l-3 3z"/></svg>
+          <span data-lang="en" class="lang-active">Download CV</span>
+          <span data-lang="fr">Télécharger CV</span>
+          <span data-lang="nl">Download CV</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <span class="footer-logo">Salma Abraray</span>
+  <span class="footer-copy">
+    <span data-lang="en" class="lang-active">© 2025 · Graphic Designer · Milan, Italy</span>
+    <span data-lang="fr">© 2025 · Graphiste · Milan, Italie</span>
+    <span data-lang="nl">© 2025 · Grafisch Ontwerper · Milaan, Italië</span>
+  </span>
+</footer>
+
+
+<!-- ===================== PROJECT MODAL (slide-in panel) ===================== -->
+<div class="modal-overlay" id="projectModal">
+  <div class="modal-panel">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-img"><img id="modalImg" src="" alt="" /></div>
+    <div class="modal-content">
+      <div class="modal-meta-row" id="modalTags"></div>
+      <h3 class="modal-title">
+        <span id="modalTitle_en" data-lang="en" class="lang-active"></span>
+        <span id="modalTitle_fr" data-lang="fr"></span>
+        <span id="modalTitle_nl" data-lang="nl"></span>
+      </h3>
+      <p class="modal-year" id="modalYear"></p>
+      <div class="modal-divider"></div>
+      <div class="modal-desc">
+        <span id="modalDesc_en" data-lang="en" class="lang-active"></span>
+        <span id="modalDesc_fr" data-lang="fr"></span>
+        <span id="modalDesc_nl" data-lang="nl"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
